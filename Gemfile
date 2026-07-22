@@ -59,7 +59,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "inertia_rails", "~> 3.21"
+gem "inertia_rails", "~> 3.22"
 gem "devise", "~> 5.0"
 gem "pundit", "~> 2.5"
 
